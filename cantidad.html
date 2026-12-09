@@ -1,0 +1,371 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cantidad a Pagar ✨</title>
+    <link rel="stylesheet" href="cantidad.css">
+</head>
+<body>
+
+<form action="guardar_pedido.php" method="POST">  <!-- ✅ ETIQUETA FORM QUE FALTABA -->
+    <div class="contenedor">
+        <div class="titulo">
+            <h2>🛒 Tu Pedido</h2>
+            <p>Selecciona cuántos deseas</p>
+        </div>
+    
+        <div class="categoria">
+            <h3>🥖 Pan</h3>
+            <div class="lista-pedido">
+                <div class="item">
+                    <span class="nombre">Pan dulce <span class="precio">$5.00</span></span>
+                    <div class="contador">
+                        <button type="button" class="menos">-</button>
+                        <input type="number" name="pan_dulce" value="0" min="0" class="cantidad" data-precio="5">
+                        <button type="button" class="mas">+</button>
+                    </div>
+                </div>
+                <div class="item">
+                    <span class="nombre">Concha <span class="precio">$10.00</span></span>
+                    <div class="contador">
+                        <button type="button" class="menos">-</button>
+                        <input type="number" name="concha" value="0" min="0" class="cantidad" data-precio="10">
+                        <button type="button" class="mas">+</button>
+                    </div>
+                </div>
+                <div class="item">
+                    <span class="nombre">Cuernito <span class="precio">$6.00</span></span>
+                    <div class="contador">
+                        <button type="button" class="menos">-</button>
+                        <input type="number" name="cuernito" value="0" min="0" class="cantidad" data-precio="6">
+                        <button type="button" class="mas">+</button>
+                    </div>
+                </div>
+                <div class="item">
+                    <span class="nombre">Oreja <span class="precio">$4.00</span></span>
+                    <div class="contador">
+                        <button type="button" class="menos">-</button>
+                        <input type="number" name="oreja" value="0" min="0" class="cantidad" data-precio="4">
+                        <button type="button" class="mas">+</button>
+                    </div>
+                </div>
+                <div class="item">
+                    <span class="nombre">Bolillo <span class="precio">$3.00</span></span>
+                    <div class="contador">
+                        <button type="button" class="menos">-</button>
+                        <input type="number" name="bolillo" value="0" min="0" class="cantidad" data-precio="3">
+                        <button type="button" class="mas">+</button>
+                    </div>
+                </div>
+                <div class="item">
+                    <span class="nombre">Donita <span class="precio">$15.00</span></span>
+                    <div class="contador">
+                        <button type="button" class="menos">-</button>
+                        <input type="number" name="donita" value="0" min="0" class="cantidad" data-precio="15">
+                        <button type="button" class="mas">+</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="categoria">
+            <h3>☕ Cafés</h3>
+            <div class="lista-pedido">
+                <div class="item">
+                    <span class="nombre">Mocca <span class="precio">$48.00</span></span>
+                    <div class="contador">
+                        <button type="button" class="menos">-</button>
+                        <input type="number" name="mocca" value="0" min="0" class="cantidad" data-precio="48">
+                        <button type="button" class="mas">+</button>
+                    </div>
+                </div>
+                <div class="item">
+                    <span class="nombre">Cappuccino <span class="precio">$67.00</span></span>
+                    <div class="contador">
+                        <button type="button" class="menos">-</button>
+                        <input type="number" name="cappuccino" value="0" min="0" class="cantidad" data-precio="67">
+                        <button type="button" class="mas">+</button>
+                    </div>
+                </div>
+                <div class="item">
+                    <span class="nombre">Espresso <span class="precio">$50.00</span></span>
+                    <div class="contador">
+                        <button type="button" class="menos">-</button>
+                        <input type="number" name="espresso" value="0" min="0" class="cantidad" data-precio="50">
+                        <button type="button" class="mas">+</button>
+                    </div>
+                </div>
+                <div class="item">
+                    <span class="nombre">Macchiato <span class="precio">$79.00</span></span>
+                    <div class="contador">
+                        <button type="button" class="menos">-</button>
+                        <input type="number" name="macchiato" value="0" min="0" class="cantidad" data-precio="79">
+                        <button type="button" class="mas">+</button>
+                    </div>
+                </div>
+                <div class="item">
+                    <span class="nombre">Latte <span class="precio">$88.00</span></span>
+                    <div class="contador">
+                        <button type="button" class="menos">-</button>
+                        <input type="number" name="latte" value="0" min="0" class="cantidad" data-precio="88">
+                        <button type="button" class="mas">+</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="categoria">
+            <h3>🍰 Postres</h3>
+            <div class="lista-pedido">
+                <div class="item">
+                    <span class="nombre">Pay de Limón <span class="precio">$35.00</span></span>
+                    <div class="contador">
+                        <button type="button" class="menos">-</button>
+                        <input type="number" name="pay_limon" value="0" min="0" class="cantidad" data-precio="35">
+                        <button type="button" class="mas">+</button>
+                    </div>
+                </div>
+                <div class="item">
+                    <span class="nombre">Pastel de Chocolate <span class="precio">$45.00</span></span>
+                    <div class="contador">
+                        <button type="button" class="menos">-</button>
+                        <input type="number" name="pastel_chocolate" value="0" min="0" class="cantidad" data-precio="45">
+                        <button type="button" class="mas">+</button>
+                    </div>
+                </div>
+                <div class="item">
+                    <span class="nombre">Helado de Vainilla <span class="precio">$30.00</span></span>
+                    <div class="contador">
+                        <button type="button" class="menos">-</button>
+                        <input type="number" name="helado_vainilla" value="0" min="0" class="cantidad" data-precio="30">
+                        <button type="button" class="mas">+</button>
+                    </div>
+                </div>
+                <div class="item">
+                    <span class="nombre">Frappé <span class="precio">$70.00</span></span>
+                    <div class="contador">
+                        <button type="button" class="menos">-</button>
+                        <input type="number" name="frappe" value="0" min="0" class="cantidad" data-precio="70">
+                        <button type="button" class="mas">+</button>
+                    </div>
+                </div>
+                <div class="item">
+                    <span class="nombre">Pastel de 3 Leche <span class="precio">$40.00</span></span>
+                    <div class="contador">
+                        <button type="button" class="menos">-</button>
+                        <input type="number" name="pastel_3leche" value="0" min="0" class="cantidad" data-precio="40">
+                        <button type="button" class="mas">+</button>
+                    </div>
+                </div>
+                <div class="item">
+                    <span class="nombre">Flan <span class="precio">$45.00</span></span>
+                    <div class="contador">
+                        <button type="button" class="menos">-</button>
+                        <input type="number" name="flan" value="0" min="0" class="cantidad" data-precio="45">
+                        <button type="button" class="mas">+</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="categoria">
+            <h3>🧊 Bebidas Frías</h3>
+            <div class="lista-pedido">
+                <div class="item">
+                    <span class="nombre">Iced Latte <span class="precio">$63.00</span></span>
+                    <div class="contador">
+                        <button type="button" class="menos">-</button>
+                        <input type="number" name="iced_latte" value="0" min="0" class="cantidad" data-precio="63">
+                        <button type="button" class="mas">+</button>
+                    </div>
+                </div>
+                <div class="item">
+                    <span class="nombre">Smoothies <span class="precio">$56.00</span></span>
+                    <div class="contador">
+                        <button type="button" class="menos">-</button>
+                        <input type="number" name="smoothies" value="0" min="0" class="cantidad" data-precio="56">
+                        <button type="button" class="mas">+</button>
+                    </div>
+                </div>
+                <div class="item">
+                    <span class="nombre">Frappuccino <span class="precio">$76.00</span></span>
+                    <div class="contador">
+                        <button type="button" class="menos">-</button>
+                        <input type="number" name="frappuccino" value="0" min="0" class="cantidad" data-precio="76">
+                        <button type="button" class="mas">+</button>
+                    </div>
+                </div>
+                <div class="item">
+                    <span class="nombre">Soda Italiana <span class="precio">$38.00</span></span>
+                    <div class="contador">
+                        <button type="button" class="menos">-</button>
+                        <input type="number" name="soda_italiana" value="0" min="0" class="cantidad" data-precio="38">
+                        <button type="button" class="mas">+</button>
+                    </div>
+                </div>
+                <div class="item">
+                    <span class="nombre">Cold Brew <span class="precio">$44.00</span></span>
+                    <div class="contador">
+                        <button type="button" class="menos">-</button>
+                        <input type="number" name="cold_brew" value="0" min="0" class="cantidad" data-precio="44">
+                        <button type="button" class="mas">+</button>
+                    </div>
+                </div>
+                <div class="item">
+                    <span class="nombre">Granizados <span class="precio">$32.00</span></span>
+                    <div class="contador">
+                        <button type="button" class="menos">-</button>
+                        <input type="number" name="granizados" value="0" min="0" class="cantidad" data-precio="32">
+                        <button type="button" class="mas">+</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="categoria">
+            <h3>🍿 Snacks</h3>
+            <div class="lista-pedido">
+                <div class="item">
+                    <span class="nombre">Panquesito de Chocolate <span class="precio">$31.00</span></span>
+                    <div class="contador">
+                        <button type="button" class="menos">-</button>
+                        <input type="number" name="panquesito_chocolate" value="0" min="0" class="cantidad" data-precio="31">
+                        <button type="button" class="mas">+</button>
+                    </div>
+                </div>
+                <div class="item">
+                    <span class="nombre">Coctel de Frutas <span class="precio">$27.00</span></span>
+                    <div class="contador">
+                        <button type="button" class="menos">-</button>
+                        <input type="number" name="coctel_frutas" value="0" min="0" class="cantidad" data-precio="27">
+                        <button type="button" class="mas">+</button>
+                    </div>
+                </div>
+                <div class="item">
+                    <span class="nombre">Pizza Hawaiana <span class="precio">$35.00</span></span>
+                    <div class="contador">
+                        <button type="button" class="menos">-</button>
+                        <input type="number" name="pizza_hawaiana" value="0" min="0" class="cantidad" data-precio="35">
+                        <button type="button" class="mas">+</button>
+                    </div>
+                </div>
+                <div class="item">
+                    <span class="nombre">Papas a la Francesa <span class="precio">$50.00</span></span>
+                    <div class="contador">
+                        <button type="button" class="menos">-</button>
+                        <input type="number" name="papas_francesa" value="0" min="0" class="cantidad" data-precio="50">
+                        <button type="button" class="mas">+</button>
+                    </div>
+                </div>
+                <div class="item">
+                    <span class="nombre">Boneless <span class="precio">$32.00</span></span>
+                    <div class="contador">
+                        <button type="button" class="menos">-</button>
+                        <input type="number" name="boneless" value="0" min="0" class="cantidad" data-precio="32">
+                        <button type="button" class="mas">+</button>
+                    </div>
+                </div>
+                <div class="item">
+                    <span class="nombre">Palomitas <span class="precio">$24.00</span></span>
+                    <div class="contador">
+                        <button type="button" class="menos">-</button>
+                        <input type="number" name="palomitas" value="0" min="0" class="cantidad" data-precio="24">
+                        <button type="button" class="mas">+</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="categoria">
+            <h3>📦 Combo Estudiantil</h3>
+            <div class="lista-pedido">
+                <div class="item">
+                    <span class="nombre">Desayuno Energético <span class="precio">$60.00</span></span>
+                    <div class="contador">
+                        <button type="button" class="menos">-</button>
+                        <input type="number" name="desayuno_energetico" value="0" min="0" class="cantidad" data-precio="60">
+                        <button type="button" class="mas">+</button>
+                    </div>
+                </div>
+                <div class="item">
+                    <span class="nombre">Almuerzo Rápido <span class="precio">$40.00</span></span>
+                    <div class="contador">
+                        <button type="button" class="menos">-</button>
+                        <input type="number" name="almuerzo_rapido" value="0" min="0" class="cantidad" data-precio="40">
+                        <button type="button" class="mas">+</button>
+                    </div>
+                </div>
+                <div class="item">
+                    <span class="nombre">Snack Estudiantil <span class="precio">$47.00</span></span>
+                    <div class="contador">
+                        <button type="button" class="menos">-</button>
+                        <input type="number" name="snack_estudiantil" value="0" min="0" class="cantidad" data-precio="47">
+                        <button type="button" class="mas">+</button>
+                    </div>
+                </div>
+                <div class="item">
+                    <span class="nombre">Combo Premium <span class="precio">$53.00</span></span>
+                    <div class="contador">
+                        <button type="button" class="menos">-</button>
+                        <input type="number" name="combo_premium" value="0" min="0" class="cantidad" data-precio="53">
+                        <button type="button" class="mas">+</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="total">
+            <h3>💰 Total a Pagar: <span id="precio-total">$0.00</span></h3>
+            <input type="hidden" name="total" id="input-total">
+        </div>
+        
+        <div class="contenedor-botones">
+             <button type="submit" class="btn-confirmar">✅ Confirmar Pedido</button>
+         </div>
+    </div>
+</form>  <!-- ✅ CIERRA EL FORMULARIO -->
+
+<div class="contenedor-boton">
+    <a href="menu.html" class="boton-volver">Volver al Menú</a>
+</div>
+
+    <script>
+        const cantidades = document.querySelectorAll('.cantidad');
+        const totalElement = document.getElementById('precio-total');
+        const inputTotal = document.getElementById('input-total');
+
+        function calcularTotal() {
+            let total = 0;
+            cantidades.forEach(input => {
+                const precio = parseFloat(input.dataset.precio);
+                const cantidad = parseInt(input.value) || 0;
+                total += precio * cantidad;
+            });
+            totalElement.textContent = '$' + total.toFixed(2);
+            inputTotal.value = total.toFixed(2);
+        }
+
+        document.querySelectorAll('.mas').forEach(btn => {
+            btn.addEventListener('click', () => {
+                const input = btn.parentElement.querySelector('.cantidad');
+                input.value = parseInt(input.value) + 1;
+                calcularTotal();
+            });
+        });
+
+        document.querySelectorAll('.menos').forEach(btn => {
+            btn.addEventListener('click', () => {
+                const input = btn.parentElement.querySelector('.cantidad');
+                if (parseInt(input.value) > 0) input.value = parseInt(input.value) - 1;
+                calcularTotal();
+            });
+        });
+
+        cantidades.forEach(input => {
+            input.addEventListener('input', calcularTotal);
+        });
+    </script>
+
+</body>
+</html>

@@ -1,0 +1,174 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    background-color: #fff7f3;
+    font-family: 'Poppins', sans-serif;
+    min-height: 100vh;
+    padding: 30px 15px;
+}
+
+.contenedor {
+    max-width: 650px;
+    margin: 0 auto;
+    background-color: #e1b582;
+    border-radius: 24px;
+    padding: 35px 25px;
+    box-shadow: 0 6px 20px rgba(180, 140, 110, 0.15);
+}
+
+.titulo {
+    text-align: center;
+    margin-bottom: 40px;
+}
+
+.titulo h2 {
+    font-family: 'Pacifico', cursive;
+    font-size: 2rem;
+    color: #5c4a3f;
+    margin-bottom: 8px;
+}
+
+.titulo p {
+    color: #9a877b;
+    font-size: 1rem;
+}
+
+.categoria {
+    margin-bottom: 45px;
+}
+
+.categoria h3 {
+    color: #d26a5c;
+    font-size: 1.15rem;
+    margin-bottom: 18px;
+    padding-bottom: 8px;
+    border-bottom: 2px solid #ffe2d6;
+}
+
+.lista-pedido {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.item {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 12px 15px;
+    background-color: #fff7f3;
+    border-radius: 12px;
+}
+
+.nombre {
+    color: #3b2e2a;
+    font-size: 0.95rem;
+}
+
+.precio {
+    color: #d26a5c;
+    font-weight: 600;
+    margin-left: 8px;
+}
+
+.contador {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.contador button {
+    width: 32px;
+    height: 32px;
+    border: none;
+    background-color: #d26a5c;
+    color: white;
+    font-size: 1.1rem;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: background-color 0.2s ease;
+}
+
+.contador button:hover {
+    background-color: #c45a4c;
+}
+
+.contador input {
+    width: 50px;
+    height: 32px;
+    text-align: center;
+    border: 1px solid #e0d0c5;
+    border-radius: 8px;
+    font-size: 0.95rem;
+    color: #5c4a3f;
+}
+
+.total {
+    text-align: center;
+    padding: 25px;
+    background: linear-gradient(135deg, #ffe2d6, #fff0e8);
+    border-radius: 15px;
+    margin-bottom: 30px;
+}
+
+.total h3 {
+    color: #5c4a3f;
+    font-size: 1.3rem;
+}
+
+#precio-total {
+    color: #d26a5c;
+    font-size: 1.5rem;
+    font-weight: 700;
+}
+
+.contenedor-boton {
+    text-align: center;
+    margin-top: 10px;
+}
+
+.boton-volver {
+    display: inline-block;
+    padding: 12px 45px;
+    background-color: #f9ece3;
+    color: #5c4a3f;
+    font-size: 1rem;
+    font-weight: 500;
+    text-decoration: none;
+    border: 2px solid #b99a86;
+    border-radius: 50px;
+    transition: all 0.3s ease;
+}
+
+.boton-volver:hover {
+    background-color: #f0dfd3;
+    border-color: #9a7d6b;
+    transform: translateY(-2px);
+}
+.contenedor-botones {
+    text-align: center;
+    margin: 25px 0;
+}
+
+.btn-confirmar {
+    padding: 14px 50px;
+    background: linear-gradient(135deg, #d26a5c, #c45a4c);
+    color: white;
+    font-size: 1rem;
+    font-weight: 600;
+    border: none;
+    border-radius: 50px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    box-shadow: 0 4px 12px rgba(210, 106, 92, 0.3);
+}
+
+.btn-confirmar:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 6px 16px rgba(210, 106, 92, 0.4);
+}
+
